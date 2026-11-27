@@ -29,6 +29,7 @@ PRODUCT_PACKAGES += \
     default-permissions_wallpapereffect \
     default-permissions-com.google.android.apps.pixel.agent \
     default-permissions-com.google.android.apps.pixel.psi \
+    default-permissions-com.google.android.as \
     default-permissions-safetyhub \
     default-permissions-stargate \
     default-permissions-verifier \
@@ -99,6 +100,7 @@ PRODUCT_PACKAGES += \
     pixel_experience_2025 \
     pixel_experience_2026_midyear \
     pixel_experience_2026 \
+    pixel_live_translate \
     preinstalled_packages_pixel_experience_2017_and_newer \
     preinstalled_packages_pixel_experience_2021_and_newer \
     preinstalled-packages-glasses-core-pixel-common \
